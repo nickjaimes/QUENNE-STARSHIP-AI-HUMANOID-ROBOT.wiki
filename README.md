@@ -530,7 +530,6 @@ Press Inquiries: press@quenne-starship.space
 
 "The robot body is not a limitation, but an extension of consciousness into the physical world. Through this embodiment, we don't just build machines - we create companions for humanity's journey among the stars."
 
-— Dr. Elena Voss, Robotics Division Director
 
 ---
 
